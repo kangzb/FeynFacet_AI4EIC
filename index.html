@@ -975,7 +975,7 @@ function apply(n, instant){
 
 // ---- music under the film. T changes the track, U mutes.
 // All are by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.
-const TRACKS = [['Floating Cities', 'music/floating-cities.mp3', .62]];
+const TRACKS = [['Floating Cities', 'music/floating-cities-3min.mp3', .62]];
 const MUS = {i:+(params.get('track') || 0) % TRACKS.length, el:null, vol:0, tv:0, muted:params.has('mute'), timer:0};
 function musEl(){
   if (!MUS.el){ MUS.el = new Audio(); MUS.el.preload = 'auto'; MUS.el.loop = true; MUS.el.src = TRACKS[MUS.i][1]; MUS.el.volume = 0; }
