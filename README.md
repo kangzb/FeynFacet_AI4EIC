@@ -15,7 +15,7 @@ It is one page: an introduction, 17 slides, and a short film of how FeynFacet wa
 | ←, PageUp | previous step |
 | M or Esc | jump menu |
 | F | full screen |
-| U | mute the music, T changes the track |
+| U | mute the music |
 | [ and ] | film slower or faster |
 
 ## Papers and code
@@ -25,7 +25,7 @@ It is one page: an introduction, 17 slides, and a short film of how FeynFacet wa
 
 ## Credits
 
-- Music: Kevin MacLeod (incompetech.com), "Floating Cities", "Inspired" and "Long Road Ahead", licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+- Music: "Floating Cities" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
 - Coastlines: Natural Earth (public domain).
 - Fonts: Fira Sans and Fira Mono (SIL Open Font License).
 - EIC overview image: Brookhaven National Laboratory.
